@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 60" fill="none">
+  <!-- Abstriq Logo — Dark variant (for light backgrounds) -->
+
+  <defs>
+    <linearGradient id="bg-grad-d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon: Orange rounded square background -->
+  <rect x="2" y="4" width="52" height="52" rx="14" fill="url(#bg-grad-d)"/>
+
+  <!-- White geometric "A" mark -->
+  <path d="M28 14 L16 46 L21 46 L24 38 L32 38 L35 46 L40 46 Z" fill="#ffffff"/>
+  <!-- Crossbar -->
+  <path d="M25.2 34 L30.8 34 L28 24 Z" fill="#F97316"/>
+
+  <!-- Wordmark (dark text for light backgrounds) -->
+  <text x="64" y="40" font-family="'Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-weight="700" font-size="30" fill="#0F172A" letter-spacing="0.5">Abstriq</text>
+</svg>

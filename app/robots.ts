@@ -1,0 +1,18 @@
+import { MetadataRoute } from 'next';
+import { COMPANY } from '@/lib/constants';
+
+export const dynamic = 'force-static';
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: '*',
+        allow: '/',
+        disallow: ['/api/', '/_next/'],
+      },
+    ],
+    sitemap: `${COMPANY.siteUrl}/sitemap.xml`,
+    host: COMPANY.siteUrl,
+  };
+}
